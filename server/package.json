@@ -1,0 +1,18 @@
+{
+  "name": "nexus-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API киберспорт-клуба NEXUS: Express + SQLite",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
